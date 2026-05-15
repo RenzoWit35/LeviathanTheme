@@ -99,6 +99,10 @@ tags (`#fauna`, `#danger-high`, `#depth-300m`) to slice across categories.
 
 [MIT](./LICENSE) — do whatever you want, attribution appreciated.
 
+## Changelog
+
+See [CHANGELOG.md](./CHANGELOG.md) for the version history.
+
 ## Submitting to the Obsidian community themes gallery
 
 This repo is structured for community submission. To list Leviathan in
